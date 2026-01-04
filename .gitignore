@@ -1,0 +1,18 @@
+# SwiftPM
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
+
+# Editor/IDE
+.idea/
+.vscode/
+
+# Local agent/runtime state
+.claude/
+.claude-session
+.codex-session
+.gemini-session
+.opencode-session
+
